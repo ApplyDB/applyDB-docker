@@ -47,3 +47,8 @@ docker compose up -d
 
 ## Note
 The database password in `docker-compose.yml` is for local use only. Do not use this setup as-is on a public server.
+
+## License
+Copyright 2026 Md Sakib Hosen (chatok-jnr)
+
+Licensed under the [Apache License 2.0](LICENSE).
